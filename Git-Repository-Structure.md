@@ -35,5 +35,7 @@
 
 
 When ready to publish, change status to `ReadyForPublish`
-Run `process_ready_articles.py` - it moves the file to 2_Publishing
+
+Run `process_ready_articles.py` - it moves the file to `2_Publishing`
+
 The `publish_workflow.py` handles the public Git push to GitHub
