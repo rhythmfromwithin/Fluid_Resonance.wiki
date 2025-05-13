@@ -25,7 +25,7 @@
 
 1. **Edit** files in `1_Review` and commit changes locally:
 
-``bash ``
+`bash `
 
 ``cd 1_Review``
 
