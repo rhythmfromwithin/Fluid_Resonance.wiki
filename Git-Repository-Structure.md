@@ -23,19 +23,19 @@
 
 ## Daily Workflow:
 
-**Edit** files in `1_Review` and commit changes locally:
+1. **Edit** files in `1_Review` and commit changes locally:
 
-`bash `
+``bash ``
 
-`cd 1_Review`
+``cd 1_Review``
 
-`git add myfile.md`
+``git add myfile.md``
 
-`git commit -m "Fixed typos in section 3"`
+``git commit -m "Fixed typos in section 3"``
 
 
-When ready to publish, change status to `ReadyForPublish`
+2. When ready to publish, change status to `ReadyForPublish`
 
-Run `process_ready_articles.py` - it moves the file to `2_Publishing`
+3. Run `process_ready_articles.py` - it moves the file to `2_Publishing`
 
-The `publish_workflow.py` handles the public Git push to GitHub
+4. The `publish_workflow.py` handles the public Git push to GitHub
